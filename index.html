@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="assets/css/login.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/logo_tt/logo_tt_1x.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <meta name="description" content="Página de login do TTwitter, onde os usuários podem acessar suas contas existentes.">
+    <meta name="robots" content="index, follow">
+
+    <title>TTwitter | Login</title>
+</head>
+<body class="container">
+
+    <header>
+        <img src="assets/images/logo_tt/logo_tt_1x.webp" alt="TTwitter" class="logo">
+    </header>
+
+    <main class="cardCadastro">
+        <h1>Bem vindo à plataforma TTwitter</h1>
+        <form class="formCadastro" action="#" method="POST">
+
+            <fieldset>
+                <legend>Email</legend>
+                <input type="email" id="email" name="email" required placeholder="example@email.com" aria-label="Email">
+            </fieldset>
+
+            <fieldset class="campoSenha">
+                <legend>Senha</legend>
+                <input type="password" id="senha" name="senha" required placeholder="• • • • • • • • •" aria-label="Senha">
+                <button type="button" class="botaoMostrarSenha" aria-label="Mostrar senha">
+                    <img loading="lazy" src="assets/images/visibilidadeIcon/visibilidadeIcon.webp" alt="" class="iconeSenha">
+                </button>
+            </fieldset>
+            <a href="#" class="esqueceuSenha">Esqueci minha senha</a>
+        </form>
+
+        <div class="entrarRegistrar">
+            <div class="botaoEntrar">
+                <button type="button" onclick="location.href='home.html'">Entrar</button>
+            </div>
+
+            <div class="botaoRegistrar">
+                <button type="button" onclick="location.href='cadastro.html'">Registrar</button>
+            </div>
+        </div>
+
+        <div class="termos">
+            <p>Li e estou de acordo com os <a href="#">Termos</a> e <a href="#">Condições de uso</a>.</p>
+        </div>
+    </main>
+
+</body>
+</html>

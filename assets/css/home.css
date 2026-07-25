@@ -1,0 +1,405 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.container {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    grid-template-columns: minmax(0, 1fr);
+    background-color: #181B24;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+.header {
+    display: flex;
+    background-color: #14161D;;
+    align-items: center;
+    width: 100%;
+    border-color: #14161D;
+    div{
+        background-color: rgba(72, 72, 72, 0.2);
+        border-radius: 25px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        input {
+            background-color: transparent;
+            border: none;
+            &::placeholder {
+                color: rgba(255, 255, 255, 0.50);
+                font-weight: 400;
+            }
+        }
+    }
+}
+.users {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border-style: solid;
+    border-color: transparent;
+}
+.usersProfiles {
+    display: flex;
+    width: 100%;
+    a {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+        span {
+            color: #FFF;
+            font-weight: 400;
+        }
+    }
+}
+.posts {
+    display: flex;
+    flex-direction: column;
+    border-style: solid;
+    border-color: transparent;
+}
+.formPost {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-color:  #181B24;
+    input {
+        background-color: transparent;
+        border: none;
+        outline: none;
+        width: 100%;
+        &::placeholder {
+            color: #FFF;
+            font-weight: 400;
+        }
+    }
+    div {
+        display: flex;
+        align-items: center;
+        position: relative;
+        button {
+            position: absolute;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: none;
+            background: #22A2F2;
+            color: #000;
+            font-weight: 600;
+        }
+    }
+}
+.postUser {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #484848;
+    .postUserInteractions {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            span {
+                color: #FFF;
+                font-weight: 400;
+            }
+        }
+    }
+    .postText {
+        color: #FFF;
+        font-weight: 400;
+        min-width: 200px;
+    }
+}
+.footer div {
+    display: flex;
+    width: 100%;
+}
+
+@media (min-width: 360px) {
+    .icon {
+        max-width: 50px;
+    }
+    .iconMagnifier {
+        max-width: 22px;
+        flex-shrink: 0;
+    }
+    .header {
+        gap: 17px;
+        border-style: solid;
+        border-width: 17px;
+        div {
+            border-radius: 25px;
+            width: 100%;
+            height: 36px;
+            input::placeholder {
+                font-size: 16px;
+            }
+        }
+    }
+    .tituloUsers {
+        color: #FFF;
+        font-size: 24px;
+        padding: 6px 0 0 0;
+        font-weight: 400;
+    }
+    .tituloUsers::after {
+        content: "Talvez você conheça";
+    }
+    .users {
+        border-width: 0px 12px;
+        justify-content: center;
+    }
+    .usersProfiles {
+        gap: 16px;
+        border-style: solid;
+        border-width: 12px 0px;
+        justify-content: center;
+        border-color: transparent;
+        .adcionar {
+            display: none;
+        }
+        a{
+            flex-direction: column;
+            span {
+                font-size: 16px;
+            }
+        }
+    }
+    .iconInteraction {
+        max-width: 24px;
+    }
+    .postImage {
+        max-width: 200px;
+    }
+    .iconUserMini {
+        max-width: 30px;
+    }
+    .posts {
+        border-width: 27px 30px;
+        gap: 28px;
+    }
+    .formPost {
+        gap: 31px;
+        border: 1px solid #484848;
+        justify-content: center;
+        border-radius: 10px;
+        input {
+            padding: 20px 11px;
+            align-items: center;
+            &::placeholder {
+                font-size: 16px;
+            }
+        }
+        div {
+            padding: 10px 14px;
+            gap: 13px;
+            button {
+                right: 14px;
+                border-radius: 10px;
+                padding: 8px 18px;
+                font-size: 12px;
+            }
+        }
+    }
+    .postUser {
+        padding: 32px 52px;
+        border-radius: 10px;
+        width: 100%;
+        gap: 5px;
+        .postUserInteractions {
+            gap: 8px;
+            a span {
+                font-size: 16px;
+            }
+        }
+        .postText {
+            font-size: 16px;
+        }
+    }
+    .footer {
+        position: sticky;
+        bottom: 0;
+    }
+    .footer div {
+        justify-content: center;
+        align-items: center;
+        gap: 24px;
+        border-style: solid;
+        border-width: 15px 50px;
+        background-color: #14161D;;
+        border-color: #14161D;
+    }
+}
+
+@media (min-width: 1440px) {
+    body.container {
+        grid-template-areas: "header header header" "footer main users";
+        grid-template-columns: minmax(0, 14%) minmax(0, 46%) minmax(0, 40%);
+        grid-template-rows: auto auto;
+    }
+    header { grid-area: header; }
+    footer  { grid-area: footer; }
+    main   { grid-area: main; }
+    .users  { grid-area: users; }
+    .icon {
+        max-width: 60px;
+    }
+    .iconMagnifier {
+        max-width: 25px;
+    }
+    .header {
+        gap: 81px;
+        border-style: solid;
+        border-width: 16px 43px;
+        div {
+            height: 35px;
+            max-width: 670px;
+            position: relative;
+            input {
+                position: absolute;
+                left: 19px;
+                &::placeholder {
+                    font-size: 20px;
+                }
+            }
+            .magnifierIcon {
+                position: absolute;
+                right: 29px;
+            }
+        }
+    }
+    .tituloUsers {
+        width: 311px;
+    }
+    .tituloUsers::after {
+        content: "Pessoas que você talvez conheça";
+    }
+    .users {
+        justify-content: flex-start;
+        align-items: center;
+        padding: 37px 0px;
+    }
+    .usersProfiles {
+        gap: 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 311px;
+        border-style: solid;
+        border-width: 12px 0px;
+        border-color: transparent;
+        .adcionar {
+            display: block;
+            border-radius: 15px;
+            background-color: #222;
+            padding: 7.5px 7.5px;
+            color: #22A2F2;
+            border: none;
+            font-size: 16px;
+            font-weight: 400;
+            margin-left: auto;
+        }
+        a {
+            display: flex;
+            flex-direction: row;
+            gap: 8px;
+            width: 100%;
+            span {
+                font-size: 20px;
+            }
+        }
+    }
+    .iconInteraction {
+        max-width: 40px;
+    }
+    .postImage {
+        max-width: 500px;
+        max-height: 500px;
+    }
+    .iconUserMini {
+        max-width: 50px;
+    }
+    .posts {
+        width: 100%;
+        border-width: 37px 0px 11px 0px;
+        gap: 30px;
+    }
+    .formPost {
+        gap: 58px;
+        border: 1px solid #484848;
+        justify-content: center;
+        border-radius: 10px;
+        input {
+            padding: 20px 0px 0px 31px;
+            align-items: center;
+            &::placeholder {
+                font-size: 15px;
+            }
+        }
+        div {
+            padding: 0px 0px 22px 34px;
+            gap: 16px;
+            button {
+                right: 33px;
+                border-radius: 10px;
+                padding: 11px 30px;
+                font-size: 12px;
+            }
+        }
+    }
+    .postUser {
+        padding: 47px 97px 32px;
+        border-radius: 10px;
+        width: 100%;
+        gap: 16px;
+        .postUserInteractions {
+            gap: 18px;
+            width: 500px;
+            a {
+                flex-direction: row;
+                gap: 15px;
+                align-items: center;
+                justify-content: center;
+                text-decoration: none;
+                span {
+                    font-size: 24px;
+                }
+            }
+            > img:first-of-type {
+                margin-left: auto;
+            }
+        }
+        .postText {
+            font-size: 16px;
+            width: 500px;
+            padding: 0px 37px 0px 0px;
+        }
+    }
+    .footer {
+        position: static;
+    }
+    .footer .icons {
+        display: flex;
+        left: 0;
+        width: auto;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 24px;
+        border-style: solid;
+        border-color: transparent;
+        border-width: 47px 37.25px;
+        background-color: transparent;
+    }
+}
