@@ -226,5 +226,10 @@ fieldset {
             }
         }
     }
-    
+    .formTermos label {
+        font-size: 16px;
+    }
+    .formTermos label a {
+        font-size: 16px;
+    }
 }
