@@ -191,6 +191,10 @@ fieldset {
     }
     .cardCadastro h1 {
         font-size: 24px;
+        padding-bottom: 32px;
+    }
+    .formCadastro {
+        gap: 27px;
     }
     .esqueceuSenha {
         display: block;
@@ -215,6 +219,12 @@ fieldset {
     }
     .termos {
         max-width: 100%;
+        p {
+            font-size: 16px;
+            a {
+                font-size: 16px;
+            }
+        }
     }
     .formTermos label {
         font-size: 16px;

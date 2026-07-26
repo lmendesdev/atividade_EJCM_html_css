@@ -151,6 +151,7 @@
     .tituloUsers {
         color: #FFF;
         font-size: 24px;
+        padding: 6px 0 0 0;
         font-weight: 400;
     }
     .tituloUsers::after {
